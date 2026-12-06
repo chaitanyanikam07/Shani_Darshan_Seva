@@ -1,0 +1,6 @@
+{
+  "name": "Shani Shingnapur",
+  "description": "Complete Darshan Guide for Shri Shani Shingnapur Temple, Maharashtra (PIN 414105) featuring live weather, Aarti schedule & alerts, crowd guidance, interactive temple map, hotels, Bhojanalay food, history, photo gallery, and Marathi/Hindi/English support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

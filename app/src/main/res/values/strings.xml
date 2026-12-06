@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Shani Shingnapur</string>
+    <string name="notification_channel_aarti_name">Aarti &amp; Crowd Alerts</string>
+    <string name="notification_channel_aarti_desc">Reminders before Shri Shani Shingnapur daily Aarti timings and Saturday crowd alerts.</string>
+</resources>
